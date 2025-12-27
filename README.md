@@ -9,6 +9,7 @@ I am a newly graduated Computer Scientist with **5+ years of hands-on experience
 
 **Core Backend (Current Focus):**
 * **.NET (C#):** Experienced from v6 to v9, currently migrating systems to **.NET 10**.
+* **Python (FastAPI)**: For LLM orchestration and RAG systems.
 * **Architecture:** DDD, Clean Architecture, SOLID Principles.
 * **Databases:** Specialist in Relational Data (PostgreSQL, SQL Server, MySQL).
 
