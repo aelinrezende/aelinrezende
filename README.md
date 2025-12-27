@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi there, I'm Aelin! 👋
+### Senior Fullstack Software Engineer | .NET & React Specialist
 
-<!--
-**aelinrezende/aelinrezende** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a newly graduated Computer Scientist with **5+ years of hands-on experience** in building scalable, enterprise-grade applications. Currently, I focus on the .NET ecosystem and modern React architectures, migrating complex legacy systems to bleeding-edge technologies.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Tech Stack & Arsenal
+
+**Core Backend (Current Focus):**
+* **.NET (C#):** Experienced from v6 to v9, currently migrating systems to **.NET 10**.
+* **Architecture:** DDD, Clean Architecture, SOLID Principles.
+* **Databases:** Specialist in Relational Data (PostgreSQL, SQL Server, MySQL).
+
+**Core Frontend:**
+* **React:** Advanced usage with **Next.js (App Router)** and TypeScript.
+* **Legacy Proficiency:** 3+ years of deep experience with **Vue.js** (Options & Composition API).
+
+**Previous Stack (Maintenance & Migration Capable):**
+* **Node.js:** Strong background with **NestJS** and TypeORM.
+
+---
+
+### 🚀 Beyond Code: Engineering Leadership
+I don't just write code; I help shape the product. Over the last 1.5 years, I have expanded my role to include:
+* **Tech Leadership:** Conducting Dailies and occasionally Retrospectives.
+* **Product Strategy:** Assisting in effort estimation, technical scoping, and backlog refinement.
+* **Quality Assurance:** Rigorous **Code Reviews** and enforcing CI/CD best practices.
+
+---
+
+### 💡 Recent Innovations
+🔭 **Current Project:** Working on **MAR.IA**, an Agentic RAG (Retrieval-Augmented Generation) platform connecting AI with social impact for the Trans community.
+
+---
+
+### 📫 Let's Connect
+* [LinkedIn](https://linkedin.com/in/aelin-rezende/)
